@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Krishna Maha Mantra</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Poppins:wght@300;400;500&display=swap"
+        rel="stylesheet">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cascadia+Code:ital,wght@0,200..700;1,200..700&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <style>
+        :root {
+            --text: #f6f3ee;
+            --accent: #e7c873;
+            --dark: rgba(0, 0, 0, 0.85);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: 'Poppins', sans-serif;
+            color: var(--text);
+            overflow-x: hidden;
+
+            background:
+                radial-gradient(circle at top, rgba(255, 215, 130, 0.18), transparent 60%),
+                linear-gradient(rgba(0, 0, 0, 0.78), rgba(0, 0, 0, 0.78)),
+                url("KRISHNA_SPIRITUAL_BACKGROUND.jpg") center/cover no-repeat;
+
+            animation: pageFade 2.2s ease forwards;
+        }
+
+        /* 🌿 Navbar */
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            height: 58px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+            z-index: 10;
+            background: rgba(0, 0, 0, 0.25);
+            backdrop-filter: blur(8px);
+            animation: slideDown 1.4s ease forwards;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: 500;
+        }
+
+        .hamburger {
+            font-size: 26px;
+            cursor: pointer;
+        }
+
+        /* 🌙 Side Menu */
+        .menu {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 72%;
+            max-width: 280px;
+            height: 100%;
+            background: var(--dark);
+            padding: 90px 26px;
+            transition: right 0.4s ease;
+            z-index: 9;
+        }
+
+        .menu.active {
+            right: 0;
+        }
+
+        .menu a {
+            display: block;
+            color: var(--text);
+            text-decoration: none;
+            font-size: 20px;
+            margin-bottom: 26px;
+            font-family: "Poppins", sans-serif;
+            transition: color 0.3s, text-shadow 0.3s;
+        }
+
+        .menu a:hover {
+            color: var(--accent);
+            text-shadow: 0 0 12px rgba(231, 200, 115, 0.6);
+        }
+
+        /* 🌸 Main Section */
+        .main {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding-top: 80px;
+        }
+
+        .container {
+            margin: -58px 0px 0px 0px;
+            text-align: center;
+            max-width: 460px;
+            padding: 30px;
+            animation: riseUp 2s ease forwards;
+            text-align: center;
+            max-width: 460px;
+            padding: 30px;
+            animation: riseUp 2s ease forwards;
+        }
+
+        h1 {
+            font-family: "Poppins", sans-serif;
+            font-size: 30px;
+            margin-bottom: 28px;
+            letter-spacing: 1.4px;
+        }
+
+        /* 🌼 Mantra */
+        .mantra {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 28px;
+            line-height: 2.1;
+            margin-bottom: 50px;
+
+            animation:
+                glow 4s ease-in-out infinite,
+                float 6s ease-in-out infinite;
+        }
+
+        /* 🔔 Play Button */
+        button {
+            background: transparent;
+            border: 1.8px solid var(--accent);
+            color: var(--accent);
+            padding: 16px 44px;
+            border-radius: 50px;
+            font-size: 15px;
+            cursor: pointer;
+            letter-spacing: 1px;
+
+            animation: pulse 3s ease-in-out infinite;
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            background: var(--accent);
+            color: #000;
+            transform: scale(1.06);
+            animation: none;
+        }
+
+        footer {
+            margin-top: 40px;
+            font-size: 14px;
+            opacity: 0.65;
+        }
+
+        /* ✨ Om watermark */
+        .om {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            font-size: 120px;
+            opacity: 0.04;
+            font-family: 'Cormorant Garamond', serif;
+            pointer-events: none;
+        }
+
+        /* 🌙 Animations */
+        @keyframes pageFade {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideDown {
+            from {
+                transform: translateY(-100%);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        @keyframes riseUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes glow {
+
+            0%,
+            100% {
+                text-shadow: 0 0 10px rgba(231, 200, 115, 0.3);
+            }
+
+            50% {
+                text-shadow: 0 0 22px rgba(231, 200, 115, 0.7);
+            }
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                box-shadow: 0 0 0 rgba(231, 200, 115, 0);
+            }
+
+            50% {
+                box-shadow: 0 0 22px rgba(231, 200, 115, 0.45);
+            }
+        }
+
+        /* 📱 Mobile */
+        @media (max-width:480px) {
+            h1 {
+                font-size: 30px;
+            }
+
+            .mantra {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="om">ॐ</div>
+
+    <!-- Navbar -->
+    <div class="navbar">
+        <div class="logo">ॐ Krishna</div>
+        <div class="hamburger" id="hamburger">☰</div>
+    </div>
+
+    <!-- Menu -->
+    <div class="menu" id="menu">
+        <a href="#home" onclick="toggleMenu()">Home</a>
+        <a href="https://rzp.io/rzp/4jG77z1" onclick="toggleMenu()">Donate</a>
+    </div>
+
+    <!-- Main -->
+    <div class="main" id="home">
+        <div class="container">
+            <h1>Krishna Maha Mantra</h1>
+
+            <div class="mantra">
+                Hare Krishna Hare Krishna<br>
+                Krishna Krishna Hare Hare<br>
+                Hare Rama Hare Rama<br>
+                Rama Rama Hare Hare
+            </div>
+
+            <button id="playBtn">Play Mantra</button>
+
+            <footer>ॐ Radhe Radhe ॐ</footer>
+        </div>
+    </div>
+
+    <!-- Audio -->
+    <audio id="mantra" loop>
+        <source src="https://res.cloudinary.com/dvvbfvvl1/video/upload/v1770381680/hare_krishna_hsfbtm.mp3" type="audio/mpeg">
+    </audio>
+
+    <audio id="bell">
+        <source src="BELL_SOUND_LINK.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        const menu = document.getElementById("menu");
+        const hamburger = document.getElementById("hamburger");
+        const mantra = document.getElementById("mantra");
+        const bell = document.getElementById("bell");
+        const btn = document.getElementById("playBtn");
+
+        let playing = false;
+
+        function toggleMenu() {
+            menu.classList.toggle("active");
+        }
+
+        hamburger.addEventListener("click", toggleMenu);
+
+        btn.addEventListener("click", () => {
+            bell.currentTime = 0;
+            bell.play();
+
+            if (!playing) {
+                mantra.play();
+                btn.textContent = "Pause Mantra";
+            } else {
+                mantra.pause();
+                btn.textContent = "Play Mantra";
+            }
+            playing = !playing;
+        });
+    </script>
+
+</body>
+
+</html>
